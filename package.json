@@ -244,7 +244,7 @@
     "eslint": "^10.17.0",
     "html-webpack-plugin": "^5.6.8",
     "style-loader": "^4.0.0",
-    "ts-loader": "^9.6.2",
+    "ts-loader": "^10.0.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
     "webpack": "^5.114.0",
